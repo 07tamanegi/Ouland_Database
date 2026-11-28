@@ -1,3 +1,3 @@
-# Ouland_Database
+# Ouland Database
 架空国家アウランド共和国のデータベースです
 AIに読み込ませたりして使ってください
