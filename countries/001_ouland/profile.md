@@ -49,6 +49,7 @@
 |社会維新党|社維|8|
 |新社会労働党|社会|5|
 |無所属|-|1|
+<img src="parliament.png" alt="parliament" height="300">
 
 (院構成(2025年11月6日現在))
 
