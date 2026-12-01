@@ -5,7 +5,7 @@
 | 通称 | |
 | 英語名 | |
 | 国コード | |
-| 国旗 | |
+| 国旗 | <img src="path/to/img" alt="national flag" height="40"> |
 | 国歌 | |
 | 首都 | |
 | 最大都市 | |
