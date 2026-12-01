@@ -5,7 +5,7 @@
 | 通称 | アウランド |
 | 英語名 | Republic of Ouland |
 | 国コード | ROO |
-| 国旗 | |
+| 国旗 | <img src="national_flag.jpeg" alt="national flag" height="40"> |
 | 国歌 |  |
 | 首都 | フサフィェル(Húsafjöll) |
 | 最大都市 | クローフォード(ClawFord) |
